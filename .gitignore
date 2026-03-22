@@ -1,0 +1,32 @@
+# ───── ENV ─────
+.env
+.env.*
+*.env
+
+# ───── NODE ─────
+node_modules/
+**/node_modules/
+
+# ───── BUILD ─────
+dist/
+build/
+.vite/
+
+# ───── LOGS ─────
+logs
+*.log
+
+# ───── OS ─────
+.DS_Store
+Thumbs.db
+
+# ───── EDITORES ─────
+.vscode/
+.idea/
+
+# ───── CACHE ─────
+.cache/
+.parcel-cache/
+
+# ───── OTROS ─────
+coverage/
