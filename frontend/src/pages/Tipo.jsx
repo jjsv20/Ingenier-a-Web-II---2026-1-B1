@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/director.css";
 
-const API = "http://localhost:4000/tipo";
+const API = import.meta.env.VITE_API_URL + "/tipo";
 const initialForm = { nombre: "", descripcion: "", fechaCreacion: "", fechaActualizacion: "" };
 
 export default function Director() {

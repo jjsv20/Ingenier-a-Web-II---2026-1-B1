@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/genero.css";
 
-const API = "http://localhost:4000/genero";
+const API = import.meta.env.VITE_API_URL + "/genero";
 const initialForm = { nombre: "", descripcion: "", estado: "Activo" };
 
 export default function Genero() {

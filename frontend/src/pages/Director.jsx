@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/director.css";
 
-const API = "http://localhost:4000/director";
+const API = import.meta.env.VITE_API_URL + "/director";
 // OJO: el backend valida 'activo'/'inactivo' en minúscula
 const initialForm = { nombre: "", estado: "activo", fechaCreacion: "", fechaActualizacion: "" };
 
