@@ -4,7 +4,7 @@ const {getConnection} = require('./db/db-connection');
 const cors = require('cors');
 
 const app = express();
-const port = 4000;
+const port = process.env.PORT;
 
 app.use(cors());
 getConnection();
