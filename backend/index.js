@@ -10,6 +10,8 @@ app.use(cors());
 getConnection();
 app.use(express.json());
 
+app.use('/usuario', require('./routes/usuario'));
+
 app.use('/genero', require('./routes/genero'));
 app.use('/director', require('./routes/director'));
 app.use('/productora', require('./routes/productora'));

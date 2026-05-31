@@ -2,6 +2,10 @@ const {Router} = require('express');
 const router = Router();
 const Tipo = require('../models/Tipo');
 const {validationResult, check} = require('express-validator');
+const {validarJWT, esAdmin} = require('../middleware/validar-roles');
+
+router.use(validarJWT);
+router.use(esAdmin);
 
 /*GET para obtener todos los generos*/
 router.get('/', async (req, res) => {

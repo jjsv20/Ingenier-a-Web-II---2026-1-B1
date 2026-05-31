@@ -2,6 +2,10 @@ const {Router} = require('express');
 const router = Router();
 const Media = require('../models/Media');
 const {validationResult} = require('express-validator');
+const {validarJWT, esAdminODocenteVisualizador} = require('../middleware/validar-roles');
+
+router.use(validarJWT);
+router.use(esAdminODocenteVisualizador);
 
 /*GET para obtener todos los generos*/
 router.get('/', async function(req, res) {
